@@ -1,3 +1,4 @@
-Hello, this is version 3 of the text.
-We are practicing Git commits frequently.
+Hello, this is version 4 of the text.
+We are now adding more lines to understand Git better.
+Remember to commit changes regularly.
 This line is unchanged in all versions.
