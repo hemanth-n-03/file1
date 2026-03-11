@@ -1,3 +1,3 @@
-Hello, this is version 2 of the text.
-We are learning Git and GitHub together.
+Hello, this is version 3 of the text.
+We are practicing Git commits frequently.
 This line is unchanged in all versions.
